@@ -2,7 +2,7 @@
 
 I find what is costing a business money, trace it to the root cause, and build the report or model that fixes the process producing it.
 
-Most organisations do not have a revenue problem. They have a visibility problem. Each project here makes one of those problems visible, in a tool a team can run without me.
+Most organisations do not have a revenue problem. They have a visibility problem. Each project here makes one of those problems visible, in a tool a team can understand and use with ease.
 
 ## Start here
 
