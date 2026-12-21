@@ -1,32 +1,40 @@
-# Run_Work
-Professional portfolio featuring data science projects, automated workflows, and research reports focusing on retail inventory, corporate finance, and data visualization
+# Data Analytics Portfolio
 
-Run_Work Portfolio
-Welcome to my professional portfolio repository. This space brings together a curated selection of my work in data analysis, financial modeling, and research reporting, demonstrating how I translate complex datasets into clear, actionable business insights.
+I find what is costing a business money, trace it to the root cause, and build the report or model that fixes the process producing it.
 
-The projects featured here reflect a commitment to precision, repeatable accuracy, and clear communication—ensuring that dense, technical findings are accessible to stakeholders and decision-makers alike.
+Most organisations do not have a revenue problem. They have a visibility problem. Each project here makes one of those problems visible, in a tool a team can run without me.
 
-Repository Structure
-To navigate the portfolio, explore the dedicated project folders below:
+## Start here
 
-01_Financial_Modeling/
+| If you have | Open |
+|---|---|
+| 30 seconds | The screenshot and headline results at the top of any project README |
+| 5 minutes | The same README: business question, findings, method |
+| 30 minutes | The project's `docs/` folder, data and workbook or code |
 
-Advanced, dynamic models (e.g., tiered logic, automated calculations) built to optimize financial forecasting and risk analysis.
+Every project follows the same template, so each one reads the same way.
 
-02_Data_Analysis_Computing/
+## Projects
 
-Data science scripts, automated workflows, and analysis leveraging tools like R and Power BI to uncover trends and patterns.
+| # | Project | Domain | Tools | Question it answers |
+|---|---|---|---|---|
+| 01 | [Recruitment Operations: Monday Report](projects/01_recruitment-ops-monday-report) | Recruitment, operations | Excel, Power Query | Which searches, clients, candidates and recruiters need attention this week, and what revenue is at risk? |
 
-03_Operational_Reporting/
+<!-- Add a row per completed project. Keep this table to finished work only. -->
 
-Frameworks, reports, and visualization updates designed to modernize legacy metrics into intuitive dashboards.
+## Earlier work
 
-Key Capabilities Demonstrated
-Data Translation: Turning high-resource, complex data structures into streamlined, highly scannable outputs.
+These folders are being reorganised into the project template above.
 
-Process Automation: Designing reliable, clean workflows that simplify repeating annual or monthly cycles.
+- [01_Financial_Modeling](01_Financial_Modeling)
+- [02_Business_Analysis](02_Business_Analysis)
+- [03_Data_Operations](03_Data_Operations)
+- [BPO_EOR_Reports](BPO_EOR_Reports)
 
-Business Fidelity: Ensuring 100% precision in environment tracking where reporting accuracy directly impacts operational decisions.
+## Data and disclosure
 
-Note on Data Integrity
-To protect proprietary information and maintain absolute confidentiality, all business-sensitive details, corporate identities, and proprietary datasets within these projects have been entirely anonymized, scrubbed, or replaced with realistic dummy data.
+Every project states where its data came from: public source, synthetic, or anonymised. No real client, employee or customer data is published. Where AI was used to generate data or help build a workbook, the project README says so.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/keithcoetzeeza)
