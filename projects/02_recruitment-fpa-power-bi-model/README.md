@@ -38,6 +38,8 @@ Five report pages, all driven by measures that recalculate live against the plac
 | Performance by Client | Account managers | Revenue, placements and contract share by client, filterable by industry |
 | Consultant Performance | Desk managers | Placements, revenue, commission, time-to-fill, success rate and a breakdown by placement status |
 
+The report opens on the CFO Cash Flow View. The CFO presents it to the director, so the monthly revenue picture comes first and the other pages support it.
+
 | Desk & Team View | CFO Cash Flow View |
 |---|---|
 | ![Desk and team view](outputs/Desk_and_Team_View.png) | ![CFO cash flow view](outputs/CFO_Cash_Flow_View.png) |
