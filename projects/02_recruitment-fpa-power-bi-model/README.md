@@ -62,7 +62,7 @@ Revenue and commission are calculated per placement in the workbook. Permanent: 
 
 ## Data and quality
 
-One fact table with a row per placement, plus a client dimension and a date table for the monthly view. Blanks in permanent-only and contract-only fields are expected. Totals shown in the report were recomputed independently from the raw columns and match. [Data dictionary](docs/data_dictionary.md) | [Data quality log](docs/data_quality_log.md)
+Built as a star schema: a placement fact table with a row per placement, related to dimension tables, plus a date table for the monthly view. Blanks in permanent-only and contract-only fields are expected. Totals shown in the report were recomputed independently from the raw columns and match. [Data dictionary](docs/data_dictionary.md) | [Data quality log](docs/data_quality_log.md)
 
 ## Run it yourself
 

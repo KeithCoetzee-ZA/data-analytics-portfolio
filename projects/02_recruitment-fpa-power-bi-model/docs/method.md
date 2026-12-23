@@ -15,6 +15,10 @@ The 40 in the contract rule is an assumed working week of 40 hours.
 - Raw Data: PlacementDate set to Date. AnnualSalary, FeePercent, BillRate, PayRate, MarginPercent, CommissionRate, RevenueAmount and CommissionAmount set to Decimal Number. TimeToFillDays set to Whole Number.
 - Clients: top 3 rows removed (title, note and spacer), then the first row promoted to headers.
 
+## Model
+
+Star schema: one fact table (Raw Data, a row per placement) related to dimension tables, plus a date table for the monthly view. Reports draw on the fact table through measures, so formatting and logic are set once at the measure and every visual inherits them.
+
 ## Measures
 
 | Measure | Definition |
