@@ -1,6 +1,6 @@
 # Data
 
-- **Source:** synthetic. All consultants, clients and placements are fictional.
+- **Source:** fictional, AI-generated with deliberate quality problems. All consultants, clients and placements are invented.
 - **File:** `workbook/stakeholder_reporting_model.xlsx`
 - **Contents:** 220 placements from 2 Jan 2025 to 22 Aug 2026, 8 consultants, 18 clients, 2 team leads, 2 desks
 - **Sheets imported into Power BI:** Raw Data (fact table), Clients (dimension) and Consultant View (consultant dimension)

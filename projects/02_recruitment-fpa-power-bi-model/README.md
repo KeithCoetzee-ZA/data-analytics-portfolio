@@ -2,7 +2,7 @@
 
 A tiered Power BI report for a recruitment and staffing business: one set of placement data, five views for different readers, from director summary to consultant performance and monthly cash flow.
 
-> **Data:** synthetic. The consultants, clients and 220 placements are fictional, built for portfolio purposes. Currency is South African rand (R).
+> **Data:** fictional. I used AI to generate a deliberately dirty placement dataset (220 placements, 8 consultants, 18 clients) so I could build the report end to end and learn how recruitment businesses report on their work. Currency is South African rand (R).
 
 ![Director summary](outputs/Director_Summary.png)
 
