@@ -17,7 +17,20 @@ The 40 in the contract rule is an assumed working week of 40 hours.
 
 ## Model
 
-Star schema: one fact table (Raw Data, a row per placement) related to dimension tables, plus a date table for the monthly view. Reports draw on the fact table through measures, so formatting and logic are set once at the measure and every visual inherits them.
+Star schema: one fact table (Raw Data, a row per placement) and three dimension tables. Every relationship is one-to-many from the dimension to the fact table, with single-direction filtering.
+
+| Dimension | Key | Fact table column | Cardinality | Filter direction |
+|---|---|---|---|---|
+| Clients | ClientID | ClientID | One to many | Single |
+| Consultant View | ConsultantID | ConsultantID | One to many | Single |
+| Date | Date | PlacementDate | One to many | Single |
+
+Measures sit on the fact table, so formatting and logic are set once at the measure and every visual inherits them.
+
+**Model notes**
+- Consultant View is a workbook sheet used as the consultant dimension. It also carries four pre-aggregated columns (AvgTimeToFillDays, PlacementsCount, TotalCommission, TotalRevenue). They are Excel outputs, and the report's numbers come from the measures on the fact table instead, so the logic lives in one place.
+- The fact table still carries client and consultant attributes (ClientName, Industry, ConsultantName, Desk, TeamLead), and the report uses them. A stricter star schema would hide those columns and use the dimension tables' attributes.
+- The Date table supplies MonthName, MonthNumber, MonthYear and MonthYearSort for the monthly view. Monthly revenue follows the placement date.
 
 ## Measures
 
@@ -29,6 +42,7 @@ Star schema: one fact table (Raw Data, a row per placement) related to dimension
 | Total Placements | `COUNTROWS('Raw Data')` |
 | Permanent Placements | Placements where PlacementType is Permanent |
 | Contract Placements | Placements where PlacementType is Contract |
+| Client Total Revenue, Client Perm Revenue, Client Contract Revenue, Client Placement Count | Client-level revenue and placement measures for the Performance by Client page |
 | Total Perm Revenue, Total Contract Revenue | Total Revenue split by PlacementType |
 | Total Perm Commission, Total Contract Commission | Total Commission split by PlacementType |
 | % Contract Revenue | Total Contract Revenue divided by Total Revenue |
