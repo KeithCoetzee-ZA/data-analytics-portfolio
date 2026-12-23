@@ -2,7 +2,7 @@
 
 A tiered Power BI report for a recruitment and staffing business: one set of placement data, five views for different readers, from director summary to consultant performance and monthly cash flow.
 
-> **Data:** synthetic. The consultants, clients and 220 placements are fictional, built for portfolio purposes. Currency is South African rand (R).
+> **Data:** fictional. I used AI to generate a deliberately dirty placement dataset (220 placements, 8 consultants, 18 clients) so I could build the report end to end and learn how recruitment businesses report on their work. Currency is South African rand (R).
 
 ![Director summary](outputs/Director_Summary.png)
 
@@ -38,6 +38,8 @@ Five report pages, all driven by measures that recalculate live against the plac
 | Performance by Client | Account managers | Revenue, placements and contract share by client, filterable by industry |
 | Consultant Performance | Desk managers | Placements, revenue, commission, time-to-fill, success rate and a breakdown by placement status |
 
+The report opens on the CFO Cash Flow View. The CFO presents it to the director, so the monthly revenue picture comes first and the other pages support it.
+
 | Desk & Team View | CFO Cash Flow View |
 |---|---|
 | ![Desk and team view](outputs/Desk_and_Team_View.png) | ![CFO cash flow view](outputs/CFO_Cash_Flow_View.png) |
@@ -45,6 +47,8 @@ Five report pages, all driven by measures that recalculate live against the plac
 | Performance by Client | Consultant Performance |
 |---|---|
 | ![Performance by client](outputs/Performance_by_Client.png) | ![Consultant performance](outputs/Consultant_Performance.png) |
+
+The model view, with the fact table, three dimensions and a date table: [outputs/Model_View.png](outputs/Model_View.png)
 
 ## Findings
 
@@ -62,7 +66,7 @@ Revenue and commission are calculated per placement in the workbook. Permanent: 
 
 ## Data and quality
 
-One fact table with a row per placement, plus a client dimension and a date table for the monthly view. Blanks in permanent-only and contract-only fields are expected. Totals shown in the report were recomputed independently from the raw columns and match. [Data dictionary](docs/data_dictionary.md) | [Data quality log](docs/data_quality_log.md)
+Built as a star schema: a placement fact table (a row per placement) related to a Clients table, a Consultant View table and a Date table, each one-to-many and single direction. Blanks in permanent-only and contract-only fields are expected. Totals shown in the report were recomputed independently from the raw columns and match. [Data dictionary](docs/data_dictionary.md) | [Data quality log](docs/data_quality_log.md)
 
 ## Run it yourself
 
@@ -77,6 +81,7 @@ Requires Power BI Desktop.
 
 - Revenue is booked at full contracted term for Active and Ended Early contracts. Production reporting should recognise revenue against actual weeks worked, and would need invoicing terms and the real commission structure.
 - The team lead slicer is a convenience filter, not security. Restricting each team lead to their own rows needs row-level security in the Power BI Service. See [docs/method.md](docs/method.md).
+- Monthly figures follow the placement date, not the date cash is collected.
 - Success rate counts only Fell Through as a failure, so Ended Early placements count as successes.
 - In the sample data, desks and placement types do not line up (46 contract placements sit on the permanent desk and 68 permanent placements on the contract desk). The report splits revenue by placement type, not by desk.
 
